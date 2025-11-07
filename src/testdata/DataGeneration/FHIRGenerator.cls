@@ -55,7 +55,7 @@ ClassMethod Generate() As %String
     Set cities = "Helsinki,Tampere,Turku,Oulu,Espoo,Vantaa,Kuopio,Lahti,Jyvaskyla,Joensuu"
     Do addr.%Set("city",$Piece(cities,",",$Random($Length(cities,",")+1)))
     Do addr.%Set("country","FI")
-    Do addr.%Set("postalCode",$Random(90000)+10000)
+    Do addr.%Set("postalCode", ""_($Random(90000)+10000))
 
     Do addrArr.%Push(addr)
     Do fhir.%Set("address",addrArr)

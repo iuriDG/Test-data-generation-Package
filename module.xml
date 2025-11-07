@@ -1,32 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Export generator="IRIS" version="1.0">
-  <Document name="test-data-generation">
-    <Module>
-      <Name>test-data-generation</Name>
-      <Version>1.0.0</Version>
-      <Packaging>module</Packaging>
-      <Description>Test data generation utilities for Patient, FHIR, and HL7</Description>
-      <Keywords>FHIR, HL7, Patient, TestData</Keywords>
-      
-      <Author>
-        <Person>
-          <Name>Iuri Goncalves</Name>
-          <Email>idg@live.com.pt</Email>
-        </Person>
-      </Author>
+<Module>
+  <Name>test-data-generation</Name>
+  <Version>1</Version>
+  <Packaging>module</Packaging>
+  <Description>Test data generation utilities for Patient, FHIR, and HL7</Description>
 
-      <Repository>
-        <Url>https://github.com/JMTI10/Test-data-generation-Package</Url>
-      </Repository>
+  <Author>Iuri Goncalves</Author>
+  <Email>idg@live.com.pt</Email>
 
-      
-      <SourcesRoot>src/testdata</SourcesRoot>
-      <Resource Name="DataGeneration.PatientDataGenerator.cls"/>
-      <Resource Name="DataGeneration.FHIRGenerator.cls"/>
-      <Resource Name="DataGeneration.HL7Generator.cls"/>
-      <Resource Name="TestData.PatientGeneratorTest.cls"/>
-      <Resource Name="TestData.FHIRGeneratorTest.cls"/>
-      <Resource Name="TestData.HL7GeneratorTest.cls"/>
-    </Module>
-  </Document>
-</Export>
+  <SourcesRoot>src/testdata</SourcesRoot>
+
+  <Resource Name="DataGeneration.FHIRGenerator.cls"/>
+  <Resource Name="DataGeneration.HL7Generator.cls"/>
+</Module>
+
+
