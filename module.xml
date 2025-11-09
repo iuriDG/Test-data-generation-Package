@@ -1,16 +1,33 @@
-<Module>
-  <Name>test-data-generation</Name>
-  <Version>1</Version>
-  <Packaging>module</Packaging>
-  <Description>Test data generation utilities for Patient, FHIR, and HL7</Description>
+<?xml version="1.0" encoding="UTF-8"?>
+<Export generator="Cache" version="25">
+  <Document name="test-data-generation.ZPM">
+    <Module>
+      <Name>test-data-generation</Name>
+      <Version>0.1.0</Version>
+      <Description>Test data generation</Description>
+      <Packaging>module</Packaging>
 
-  <Author>Iuri Goncalves</Author>
-  <Email>idg@live.com.pt</Email>
+      <Resource Name="DataGeneration.PKG"/>
+      <Resource Name="TestData.PKG"/>
 
-  <SourcesRoot>src/testdata</SourcesRoot>
-
-  <Resource Name="DataGeneration.FHIRGenerator.cls"/>
-  <Resource Name="DataGeneration.HL7Generator.cls"/>
-</Module>
-
-
+      <WebApplication
+      CookiePath="/csp/user/"
+      DefaultTimeout="900"
+      DeployPath="${cspdir}user/"
+      Description="User Namespace applications"
+      GroupById="%ISCMgtPortal"
+      MatchRoles=":{$globalsDbRole}"
+      PasswordAuthEnabled="1"
+      Recurse="1"
+      ServeFiles="2"
+      ServeFilesTimeout="3600"
+      UnauthenticatedEnabled="1"
+      Url="/csp/user"
+      UseSessionCookie="2"/>
+      
+      
+      <LifecycleClass>%IPM.Lifecycle.Module</LifecycleClass>
+      <SourcesRoot>src/testdata</SourcesRoot>
+    </Module>
+  </Document>
+</Export>
