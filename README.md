@@ -8,6 +8,9 @@ HL7Generator → HL7 v2.x patient message (pipe-delimited text)
 
 It also contains corresponding unit tests under src/testdata/TestData.
 
+These generators can be used to quickly create synthetic patient data for testing, demo environments, or development of healthcare applications. 
+The generated data is not real and follows simple HL7 / FHIR structures.
+
 Prerequisites
 
 Docker
@@ -55,6 +58,9 @@ do ##class(TestData.PatientGeneratorTest).Run()
 do ##class(TestData.FHIRGeneratorTest).Run()
 do ##class(TestData.HL7GeneratorTest).Run()
 
+Each test prints simple PASS/FAIL messages for validation checks such as message structure, HL7 version, and gender field.
+All included tests should complete successfully when the code is loaded correctly.
+
 Run all Generators and test
 
 do $system.OBJ.LoadDir("/irisdev/app/src/testdata/DataGeneration","ck")
@@ -73,3 +79,8 @@ File Structure
    PatientGeneratorTest.cls   → Tests for PatientDataGenerator
    FHIRGeneratorTest.cls      → Tests for FHIRGenerator
    HL7GeneratorTest.cls       → Tests for HL7Generator
+
+   Notes:
+   Tested on InterSystems IRIS Community 2025.1 (Docker).
+   Compatible with ZPM 0.10.4 for optional module loading.
+   This package is designed as a standalone test data generator and does not require module.xml for normal use.
